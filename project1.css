@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page {
+    width: 100svw;
+    height: 100vh;
+    background-color: white;
+}
+
+.page1 {
+    background: url(./public/background_page1.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.parent-1 {
+    display: flex;
+    justify-content: end;
+    position: relative;
+    top: 20px;
+    
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.parentContainer {
+    position: relative;
+    top: 20%;
+}
+.sub-1{
+    position: relative;
+        left: 150px;
+        font-size: 25px;
+        top: -70px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    border: 2px solid black;
+    margin: 10px;
+    box-shadow: rgba(50, 50, 70, 0.9) 0px 13px 27px -5px,
+        rgba(0, 0, 0, 0.5) 0px 8px 16px -8px;
+    border-radius: 10px;
+}
+.box:hover {
+    /* background-color: black; */
+    transform: scale(1.2);
+}
+
+.sub-2 {
+    position: relative;
+    right: 5%;
+}
+
+
+#p2 {
+  background-color: white;
+}
+h1{
+    text-align: center;
+    position: relative;
+    top: 60px;
+    left: 50px;
+}
+.subtitle{
+    text-align: center;
+    color: #555;
+    font-size: 25px;
+    position: relative;
+        top: 75px;
+        left: 40px;
+}
+
+.matrix{
+    width: 650px;
+    height: fit-content;
+    margin: 100px auto;
+    display: grid;
+    grid-template-columns:  1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap:20px;
+    /* background-color: red; */
+    position: relative;
+    bottom: 50px;
+    left: 50px;
+    top: 0px;
+}
+.cell{
+    height: 120px;
+    width: 270px;
+    background: white;
+    border: 2px solid #333;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.3);
+}
+.cell:hover {
+    /* background-color: black; */
+    transform: scale(1.2);
+}
+.icon{
+    width: 150px;
+    height: 60px;
+    background-color: #333;
+    background-image: url("public/icon_page2.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+.text{
+    text-align: start;
+    font-size: 15px;
+    /* color: red; */
+
+}
+b{
+    display: block;
+    /* font-weight: bold; */
+    margin-bottom: 6px;
+    font-size: 18px;
+    color: red;
+}
+p{
+    margin: 0;
+    font-size: 15px;
+    color: #444;    
+}
+#p3 {
+  /* background-color: burlywood; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-box {
+        width: 850px;
+        height: 420px;
+        /* margin: 120px auto; */
+        display: flex;
+        align-items: center;
+        justify-content: center ;
+        border-radius: 16px;
+        background: #1f4db8;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .content-box {
+        flex: 1;
+        color: white;
+        padding: 40px;
+    }
+
+    .content-box h2 {
+        margin-top: 0;
+    }
+
+    .content-box p {
+        font-size: 14   px;
+        line-height: 1.6;
+    }
+
+
+    .btn-box {
+        margin-top: 20px;
+        width: 120px;
+        padding: 10px;
+        text-align: center;
+        border: 2px solid white;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+        .btn-box:hover {
+            /* background-color: black; */
+            transform: scale(1.2);
+        }
+
+
+    .image-box {
+        width: 260px;
+        height: 360px;
+        margin-right: 30px;
+        background: white;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        top: 150px;
+        background-image: url("public/girl_image_page3.jpg");
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+    }
+
+    .image-box img {
+        width: 50%;
+        height: 75%;
+    }
+#p4 {
+  background-color: white;
+} 
+.man {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.man-container {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+}
+
+.man-image {
+    width: 50%;
+    height: 100%;
+    position: relative;
+    bottom: -50px;
+}
+
+.man-image img {
+    width: 100%;
+    max-width: 400px;
+}
+
+
+.man-content {
+    width: 50%;
+}
+
+.man-content h5 {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.man-content h1 {
+    font-size: 36px;
+    position: relative;
+    left: -70px;
+}
+
+.man-content p {
+    color: #555;
+    line-height: 1.6;
+    position: relative;
+    top: 0px;
+    font-size: 18px;
+}
+
+.man-content ul {
+    padding-left: 20px;
+    color: #ff7a00;
+    position: relative;
+        top: 10px;
+        font-size: 18px;
+}
+
+.read-btn {
+    background: #2f6bff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    position: relative;
+    top: 75px;
+}
+.read-btn:hover {
+    /* background-color: black; */
+    transform: scale(1.2);
+}
+
+.phone-icon {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    left: 200px;
+    bottom: 110px;
+    background: url("public/phone_icon_page4.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.phone-icon:hover {
+    /* background-color: black; */
+    transform: scale(1.2);
+}
+
+/* .phone-icon img {
+    width: 20px;
+} */
+
+.contact-btn {
+    position: relative;
+    bottom: 160px;
+    left: 900px;
+    background: #2f6bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.contact-btn:hover {
+    /* background-color: black; */
+    transform: scale(1.2);
+}
+.p4h1{
+    position: relative;
+    bottom: 70px;
+}
